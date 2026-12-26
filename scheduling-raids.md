@@ -49,7 +49,11 @@ Only officers and raid leads can do this. If someone tells you in Discord or a w
 
 ## Continue on another night
 
-Didn't clear it? Once at least one boss is dead, a **Continue** button appears on Signups.
+Didn't clear it? Once at least one boss is dead, a **Continue** button appears on Signups, beside the boss count.
+
+![The Continue button on the Signups tab, outlined](images/continue-button.png){: width="560"}
+
+Click it to open this window:
 
 ![The Continue window](images/continue.png)
 
