@@ -15,12 +15,14 @@ Keep the block between the two `---` lines at the top. It holds the page's title
 
 | You want | Write |
 |---|---|
-| A heading | `## Heading` |
+| A heading | `## Heading`, or `### Heading` for a smaller one under it |
 | Bold | `**bold**` |
 | A link to another page | `[Raids](raids-and-signups.md)` |
 | A command | `` `/solis` `` |
 | A picture | `![What it shows](images/lineup.png)` |
 | A highlighted box | The text, then `{: .note .tip}` on the next line. Also `.important` and `.warning` |
+
+The "On this page" list makes itself from the headings, once a page has three or more. It needs no edits.
 
 ## Swap a picture
 

@@ -46,6 +46,10 @@ main .gallery p { margin: 0; max-width: none; }
 main .gallery p:first-child { grid-column: 1 / -1; }
 main .gallery a { display: block; margin-top: 10px; }
 
+.toc p { margin-bottom: 6px; }
+.toc ul { margin: 0; padding-left: 22px; }
+.toc li + li, .toc li li { margin-top: 3px; }
+
 main table { display: block; width: fit-content; max-width: 100%; overflow-x: auto; border-collapse: collapse; background: #101828cc; border-radius: 14px; padding: 4px 18px; margin: 0 0 18px; }
 th, td { padding: 11px 18px 11px 0; text-align: start; vertical-align: top; }
 th { color: var(--mute); font-weight: 500; }

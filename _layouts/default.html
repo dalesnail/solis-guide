@@ -27,7 +27,16 @@
 </nav>
 <main id="content">
 {% if page.name != "index.md" %}<h1>{{ page.title }}</h1>{% endif %}
-{{ content }}
+{% comment %} "On this page": made from the page's own headings, above the first one, when there are more than two. {% endcomment %}
+{% assign parts = content | split: '<h2 id="' %}{% assign subs = content | split: '<h3 id="' %}{% assign links = parts.size | plus: subs.size | minus: 2 %}
+{% if links > 2 and page.name != "index.md" %}{{ parts[0] }}
+<section class="toc" aria-labelledby="on-this-page">
+<p id="on-this-page"><strong>On this page</strong></p>
+<ul>{% for part in parts offset: 1 %}{% assign bits = part | split: '<h3 id="' %}
+<li>{% for bit in bits %}{% assign id = bit | split: '"' | first %}{% assign after = bit | split: '">' %}{% assign text = after[1] | split: '</h' | first %}{% if forloop.index == 2 %}<ul>{% endif %}{% if forloop.first %}<a href="#{{ id }}">{{ text }}</a>{% else %}<li><a href="#{{ id }}">{{ text }}</a></li>{% endif %}{% if forloop.last and bits.size > 1 %}</ul>{% endif %}{% endfor %}</li>{% endfor %}
+</ul>
+</section>
+{% for part in parts offset: 1 %}<h2 id="{{ part }}{% endfor %}{% else %}{{ content }}{% endif %}
 </main>
 </div>
 <footer>This guide describes Solis {{ site.solis_version }}. Solis is a fan-made addon and isn't affiliated with Blizzard Entertainment.</footer>

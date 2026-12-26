@@ -5,16 +5,6 @@ description: "Reserve items, roll, understand who wins, and run loot as master l
 
 Reserve the items you want before the raid. When one drops, only the people who reserved it roll for it. Everything else is an open roll.
 
-**On this page**
-
-- [Reserve an item](#reserve-an-item)
-- [When loot drops](#when-loot-drops)
-- [Who wins](#who-wins)
-- [For raid leads](#for-raid-leads)
-- [Reserve for someone else](#reserve-for-someone-else)
-- [For the master looter](#for-the-master-looter)
-- [Common questions](#common-questions)
-
 ## Reserve an item
 
 Open the raid, then its **Soft Res** tab. The tab only appears when the raid uses soft reserves.
