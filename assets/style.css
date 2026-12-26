@@ -63,7 +63,7 @@ main summary { cursor: pointer; padding: 8px 0; }
 main details p { margin: 6px 0 12px; }
 
 /* The "On this page" box. The arrows fold the box and the sections with smaller ones under them. */
-main .toc { width: fit-content; min-width: min(300px, 100%); background: #121c30; border: 1px solid var(--line); border-radius: 12px; padding: 6px 18px 6px 14px; margin: 0 0 8px; font-size: 15px; line-height: 1.35; }
+main .toc { width: fit-content; max-width: 100%; background: #121c30; border: 1px solid var(--line); border-radius: 12px; padding: 6px 18px 6px 14px; margin: 0 0 8px; font-size: 15px; line-height: 1.35; }
 main .toc summary { display: flex; align-items: center; gap: 8px; list-style: none; padding: 4px 0; }
 main .toc summary::-webkit-details-marker { display: none; }
 main .toc summary::before { content: ""; flex: none; width: 6px; height: 6px; margin: 0 3px 0 1px; border: solid var(--mute); border-width: 0 2px 2px 0; transform: rotate(-45deg); transition: transform .15s; }
