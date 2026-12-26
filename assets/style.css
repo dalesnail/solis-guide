@@ -109,7 +109,12 @@ mark { background: none; color: var(--link); font-weight: 600; }
 /* The menu stays in view while the page scrolls, and scrolls by itself in a short window. */
 @media (min-width: 821px) {
   nav { position: sticky; top: 0; max-height: 100vh; display: flex; flex-direction: column; margin-top: -16px; padding-top: 16px; }
-  #menu { position: relative; overflow-y: auto; margin-inline: -12px; padding: 0 12px 16px; scrollbar-width: thin; scrollbar-color: var(--line) transparent; }
+  /* Search has the size and place of a highlighted page in the menu. */
+  #open-search { width: auto; margin-inline: -12px; padding: 6px 11px; border-radius: 9px; font-size: inherit; }
+  #open-search kbd { margin-block: -4px; }
+  /* A scroll bar sits in the space beside the menu, so the pages keep their width. */
+  #menu { position: relative; overflow: hidden auto; margin-inline: -12px -28px; padding: 0 0 16px 12px; scrollbar-width: thin; scrollbar-color: var(--line) transparent; }
+  #menu > :is(h2, ul) { width: 230px; }
 }
 
 @media (max-width: 820px) {
