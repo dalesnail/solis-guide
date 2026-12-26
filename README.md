@@ -34,7 +34,7 @@ Put the new picture in `images` with the same name as the old one. To use a new 
 
 ## After a Solis release
 
-- In `whats-new.md`, change the "Next version" heading to the version number and date, or add a new heading with the changes.
+- In `whats-new.md`, change the "Next version" heading to the version number and date, or add a new heading with the changes. End each line with a link to the part of the guide that explains it.
 - Update `solis_version` in `_config.yml`. It shows at the bottom of every page.
 
 ## Bug reports
