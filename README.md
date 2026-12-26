@@ -24,6 +24,10 @@ Keep the block between the two `---` lines at the top. It holds the page's title
 
 The "On this page" box makes itself from the headings, once a page has three or more. To leave it off a page, add `toc: false` under the description at the top.
 
+## Search
+
+Search updates itself with every change to a page. To teach it another word players use, add it to the list at the top of `assets/search.js`.
+
 ## Swap a picture
 
 Put the new picture in `images` with the same name as the old one. To use a new name, change it in the page too.
