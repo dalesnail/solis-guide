@@ -3,8 +3,6 @@ title: "What's new"
 description: "The changes in each version of Solis."
 ---
 
-The changes players notice in each version, with links to where the guide explains them.
-
 ## v0.5.1 (2026-12-26)
 - New: a banner with the full message when the guild message of the day changes, or after you log in if it changed while you were away. It shows when notifications are set to Everything. [Notifications](settings-skins-and-notifications.md#notifications)
 - Horde skin: the mark for the character you're on, in About Me, is bone instead of red, so it no longer looks like the "Solis update required" mark.
