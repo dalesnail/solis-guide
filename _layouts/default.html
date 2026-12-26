@@ -30,12 +30,11 @@
 {% comment %} "On this page": made from the page's own headings, above the first one, when there are more than two. {% endcomment %}
 {% assign parts = content | split: '<h2 id="' %}{% assign subs = content | split: '<h3 id="' %}{% assign links = parts.size | plus: subs.size | minus: 2 %}
 {% if links > 2 and page.toc != false and page.name != "index.md" %}{{ parts[0] }}
-<section class="toc" aria-labelledby="on-this-page">
-<p id="on-this-page"><strong>On this page</strong></p>
+<details class="toc" open><summary>On this page</summary>
 <ul>{% for part in parts offset: 1 %}{% assign bits = part | split: '<h3 id="' %}
-<li>{% for bit in bits %}{% assign id = bit | split: '"' | first %}{% assign after = bit | split: '">' %}{% assign text = after[1] | split: '</h' | first %}{% if forloop.index == 2 %}<ul>{% endif %}{% if forloop.first %}<a href="#{{ id }}">{{ text }}</a>{% else %}<li><a href="#{{ id }}">{{ text }}</a></li>{% endif %}{% if forloop.last and bits.size > 1 %}</ul>{% endif %}{% endfor %}</li>{% endfor %}
+<li>{% if bits.size > 1 %}<details><summary>{% endif %}{% for bit in bits %}{% assign id = bit | split: '"' | first %}{% assign after = bit | split: '">' %}{% assign text = after[1] | split: '</h' | first %}{% if forloop.first %}<a href="#{{ id }}">{{ text }}</a>{% if bits.size > 1 %}</summary><ul>{% endif %}{% else %}<li><a href="#{{ id }}">{{ text }}</a></li>{% endif %}{% endfor %}{% if bits.size > 1 %}</ul></details>{% endif %}</li>{% endfor %}
 </ul>
-</section>
+</details>
 {% for part in parts offset: 1 %}<h2 id="{{ part }}{% endfor %}{% else %}{{ content }}{% endif %}
 </main>
 </div>

@@ -46,10 +46,6 @@ main .gallery p { margin: 0; max-width: none; }
 main .gallery p:first-child { grid-column: 1 / -1; }
 main .gallery a { display: block; margin-top: 10px; }
 
-.toc p { margin-bottom: 6px; }
-.toc ul { margin: 0; padding-left: 22px; }
-.toc li + li, .toc li li { margin-top: 3px; }
-
 main table { display: block; width: fit-content; max-width: 100%; overflow-x: auto; border-collapse: collapse; background: #101828cc; border-radius: 14px; padding: 4px 18px; margin: 0 0 18px; }
 th, td { padding: 11px 18px 11px 0; text-align: start; vertical-align: top; }
 th { color: var(--mute); font-weight: 500; }
@@ -65,6 +61,23 @@ main .note { background: var(--note); border-radius: 14px; padding: 16px 20px; m
 main details { background: #101828cc; border-radius: 12px; padding: 6px 18px; margin-bottom: 8px; }
 main summary { cursor: pointer; padding: 8px 0; }
 main details p { margin: 6px 0 12px; }
+
+/* The "On this page" box. The arrows fold the box and the sections with smaller ones under them. */
+main .toc { width: fit-content; min-width: min(300px, 100%); background: #121c30; border: 1px solid var(--line); border-radius: 12px; padding: 6px 18px 6px 14px; margin: 0 0 8px; font-size: 15px; line-height: 1.35; }
+main .toc summary { display: flex; align-items: center; gap: 8px; list-style: none; padding: 4px 0; }
+main .toc summary::-webkit-details-marker { display: none; }
+main .toc summary::before { content: ""; flex: none; width: 6px; height: 6px; margin: 0 3px 0 1px; border: solid var(--mute); border-width: 0 2px 2px 0; transform: rotate(-45deg); transition: transform .15s; }
+main .toc details[open] > summary::before, main .toc[open] > summary::before { transform: rotate(45deg); }
+main .toc > summary { font-weight: 600; }
+main .toc ul { list-style: none; margin: 0; padding: 0; }
+main .toc li { margin: 0; }
+main .toc a { display: inline-block; padding: 4px 0; text-decoration: none; }
+main .toc a:hover { text-decoration: underline; }
+main .toc li > a { margin-left: 20px; }
+main .toc li details { background: none; border-radius: 0; padding: 0; margin: 0; }
+main .toc li summary { padding: 0; }
+main .toc li li { margin-left: 23px; border-left: 1px solid var(--line); }
+main .toc li li > a { margin-left: 12px; }
 
 /* The menu stays in view while the page scrolls, and scrolls by itself in a short window. */
 @media (min-width: 821px) {

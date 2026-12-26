@@ -22,7 +22,7 @@ Keep the block between the two `---` lines at the top. It holds the page's title
 | A picture | `![What it shows](images/lineup.png)` |
 | A highlighted box | The text, then `{: .note .tip}` on the next line. Also `.important` and `.warning` |
 
-The "On this page" list makes itself from the headings, once a page has three or more. To leave it off a page, add `toc: false` under the description at the top.
+The "On this page" box makes itself from the headings, once a page has three or more. To leave it off a page, add `toc: false` under the description at the top.
 
 ## Swap a picture
 
