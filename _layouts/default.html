@@ -29,7 +29,7 @@
 {% if page.name != "index.md" %}<h1>{{ page.title }}</h1>{% endif %}
 {% comment %} "On this page": made from the page's own headings, above the first one, when there are more than two. {% endcomment %}
 {% assign parts = content | split: '<h2 id="' %}{% assign subs = content | split: '<h3 id="' %}{% assign links = parts.size | plus: subs.size | minus: 2 %}
-{% if links > 2 and page.name != "index.md" %}{{ parts[0] }}
+{% if links > 2 and page.toc != false and page.name != "index.md" %}{{ parts[0] }}
 <section class="toc" aria-labelledby="on-this-page">
 <p id="on-this-page"><strong>On this page</strong></p>
 <ul>{% for part in parts offset: 1 %}{% assign bits = part | split: '<h3 id="' %}

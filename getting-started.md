@@ -1,6 +1,7 @@
 ---
 title: "Getting started"
 description: "Install Solis and get set up in about five minutes."
+toc: false
 ---
 
 You can be set up in about five minutes. Most of that is telling your guild what you play.
