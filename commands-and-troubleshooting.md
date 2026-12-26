@@ -72,4 +72,4 @@ Pick your time zone in **Settings > General**. Automatic uses your computer's cl
 
 ## Found a bug?
 
-Leave a comment on the Solis page on CurseForge. Say what you were doing, what happened, and which version you have. The version is at the bottom of **Settings > General**.
+[Report it here](report-a-bug.md). It takes a couple of minutes.

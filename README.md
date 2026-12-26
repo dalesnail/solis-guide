@@ -37,6 +37,10 @@ Put the new picture in `images` with the same name as the old one. To use a new 
 - In `whats-new.md`, change the "Next version" heading to the version number and date, or add a new heading with the changes.
 - Update `solis_version` in `_config.yml`. It shows at the bottom of every page.
 
+## Bug reports
+
+Reports from the site land under **Issues** in this repo. The questions on the form are in `.github/ISSUE_TEMPLATE/bug.yml`.
+
 ## Where the rest is
 
 `_layouts/default.html` is the frame around every page, and `assets/style.css` holds the colors and sizes.

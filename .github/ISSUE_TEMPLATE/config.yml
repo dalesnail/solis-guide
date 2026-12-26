@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Something is missing or out of date
+    url: https://solis.dalesnail.com/commands-and-troubleshooting.html
+    about: Most missing data comes back by itself. Try these steps first.

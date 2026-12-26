@@ -1,0 +1,54 @@
+name: Report a bug
+description: Something in Solis doesn't work the way it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for the report. Everything you write here is public, so leave out anything private.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Say what you expected too, if it isn't obvious.
+    validations: { required: true }
+  - type: textarea
+    id: steps
+    attributes:
+      label: What were you doing just before?
+      placeholder: "For example: I opened a raid, went to Soft Res and clicked an item twice."
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes:
+      label: Solis version
+      description: It's at the bottom of Settings > General.
+      placeholder: v0.4.0
+    validations: { required: true }
+  - type: dropdown
+    id: where
+    attributes:
+      label: Which part of Solis?
+      options:
+        - Raids and signups
+        - Lineup and teams
+        - Soft reserves
+        - Loot window and rolls
+        - Members and About Me
+        - Crafting
+        - Guild bank
+        - Guild tab and chat
+        - Notifications and popups
+        - Settings and skins
+        - This guide
+        - Something else or not sure
+    validations: { required: true }
+  - type: dropdown
+    id: often
+    attributes:
+      label: How often does it happen?
+      options: [Every time, Sometimes, Only once so far]
+  - type: textarea
+    id: extra
+    attributes:
+      label: Error text or screenshots
+      description: If the game showed an error message, paste it here. You can also drag in pictures.

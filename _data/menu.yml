@@ -20,3 +20,4 @@
   pages:
     - { title: "Commands and troubleshooting", file: commands-and-troubleshooting }
     - { title: "What's new", file: whats-new }
+    - { title: "Report a bug", file: report-a-bug }
