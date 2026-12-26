@@ -38,11 +38,15 @@ Small cards that pop up on screen. They're off until you choose what to see in *
 
 | Show | What you get |
 |---|---|
-| **Everything** | New raids, a reminder if you haven't answered the day before, raids moved or cancelled, reserves locked, and a reminder 30 minutes before the start |
+| **Everything** | New raids, a reminder if you haven't answered the day before, raids moved or cancelled, reserves locked, a new guild message of the day, and a reminder 30 minutes before the start |
 | **Signups only** | New raids and the reminder to answer |
 | **Off** | Nothing |
 
 Both of the first two also tell you when a new Solis version is out. Raid leads hear about it when someone changes their answer in the last 6 hours before their raid.
+
+A new guild message of the day gets a bigger banner with the whole message. If it changed while you were away, the banner shows once after you log in. Click it to open the Guild tab.
+
+![The message of the day banner](images/message-banner.png)
 
 Click a card to open what it's about, or right-click to close it. During combat, cards wait until the fight is over. **Size** has a one-line version called Compact.
 
@@ -53,6 +57,8 @@ Click a card to open what it's about, or right-click to close it. During combat,
 ![The popup preview, with sample popups and a grid](images/popup-preview.png)
 
 The bar at the bottom can show a grid, change its size and snap popups to it. **Reset** puts one back, **Reset all** puts them all back.
+
+To keep the loot, roll and raid question windows from being dragged by accident, turn on **Lock popups** in **Settings > General**. **Preview** still moves them.
 
 ## Everything else in General
 

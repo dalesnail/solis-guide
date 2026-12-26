@@ -7,7 +7,7 @@ description: "The guild home page and searchable chat history."
 
 ![The Guild tab, with its parts numbered](images/guild.png)
 
-1. **Message of the Day** comes straight from the game.
+1. **Message of the Day** comes straight from the game. Solis can also [show you when it changes](settings-skins-and-notifications.md#notifications).
 2. **About** is a short introduction to the guild.
 3. **Discord** holds the invite link. Click it, then press Ctrl+C to copy.
 4. **Edit** lets officers change About and Discord.
