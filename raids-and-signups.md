@@ -5,6 +5,8 @@ description: "Sign up for raids, answer a whole night at once and mark yourself 
 
 The **Raids** tab lists every raid you're invited to, with your answer and how full it is. Click one to open it.
 
+## The raids list
+
 ![The raids list](images/raids-list.png)
 
 Raids joined by a line on the left are on the same night. A small loop beside the time means the raid repeats, so another one follows next week.
