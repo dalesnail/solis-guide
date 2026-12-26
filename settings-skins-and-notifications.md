@@ -1,0 +1,69 @@
+---
+title: "Settings, skins and notifications"
+description: "Skins, notifications, popup positions and other settings."
+---
+
+Open the last tab, or right-click the minimap button.
+
+## Skins
+
+Pick one in **Settings > Look**. It changes at once, with no reload.
+
+<div class="gallery" markdown="1">
+
+**Space,** the default
+[![The Space skin](images/skin-space.png)](images/skin-space.png)
+
+**Classic,** like the game's own windows
+[![The Classic skin](images/skin-classic.png)](images/skin-classic.png)
+
+**Dark**
+[![The Dark skin](images/skin-dark.png)](images/skin-dark.png)
+
+**Horde**
+[![The Horde skin](images/skin-horde.png)](images/skin-horde.png)
+
+**Alliance**
+[![The Alliance skin](images/skin-alliance.png)](images/skin-alliance.png)
+
+</div>
+
+Click a picture to see it full size. The same settings page has a switch for the role icons on raid pages.
+
+## Notifications
+
+Small cards that pop up on screen. They're off until you choose what to see in **Settings > General**.
+
+![Three notifications: a new raid, a raid starting soon, and reserves locked](images/notifications.png)
+
+| Show | What you get |
+|---|---|
+| **Everything** | New raids, a reminder if you haven't answered the day before, raids moved or cancelled, reserves locked, and a reminder 30 minutes before the start |
+| **Signups only** | New raids and the reminder to answer |
+| **Off** | Nothing |
+
+Both of the first two also tell you when a new Solis version is out. Raid leads hear about it when someone changes their answer in the last 6 hours before their raid.
+
+Click a card to open what it's about, or right-click to close it. During combat, cards wait until the fight is over. **Size** has a one-line version called Compact.
+
+## Move the popups
+
+**Settings > General > Popup positions** shows every popup at once so you can drag each one where you want it: notifications, loot rolls, the loot window and the raid question.
+
+![The popup preview, with sample popups and a grid](images/popup-preview.png)
+
+The bar at the bottom can show a grid, change its size and snap popups to it. **Reset** puts one back, **Reset all** puts them all back.
+
+## Everything else in General
+
+| Setting | What it does |
+|---|---|
+| **Minimap button** | Shows or hides it. Drag the button to move it around the minimap |
+| **Guild key opens Solis** | Your guild key opens Solis instead of the game's guild window. While this is off, Shift and the guild key opens Solis |
+| **Chat tab** | Turns guild chat history on or off |
+| **Scale** | Makes the window bigger or smaller, from 80% to 130% |
+| **Master Loot Window** | The lowest quality the loot window opens for, outside scheduled raids |
+| **Roll time** | How long your rolls run, outside scheduled raids |
+| **Time zone** | Used for "your time" everywhere. Automatic follows your computer |
+
+To shrink the window to a small bar, click the dash beside its X.

@@ -1,0 +1,22 @@
+# The menu on every page. To add a page, add a line with its title and file name (without .md).
+- heading: Start here
+  pages:
+    - { title: "Home", file: index }
+    - { title: "Getting started", file: getting-started }
+- heading: For everyone
+  pages:
+    - { title: "Raids and signups", file: raids-and-signups }
+    - { title: "Soft reserves and loot", file: soft-reserves-and-loot }
+    - { title: "Members and About Me", file: members-and-about-me }
+    - { title: "Crafting and guild bank", file: crafting-and-guild-bank }
+    - { title: "Guild tab and chat", file: guild-tab-and-chat }
+    - { title: "Settings, skins and notifications", file: settings-skins-and-notifications }
+- heading: For leads and officers
+  pages:
+    - { title: "Scheduling raids", file: scheduling-raids }
+    - { title: "Lineups and teams", file: lineups-and-teams }
+    - { title: "Officer and GM settings", file: officer-and-gm-settings }
+- heading: Reference
+  pages:
+    - { title: "Commands and troubleshooting", file: commands-and-troubleshooting }
+    - { title: "What's new", file: whats-new }
