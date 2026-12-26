@@ -7,7 +7,9 @@ The **Raids** tab lists every raid you're invited to, with your answer and how f
 
 ![The raids list](images/raids-list.png)
 
-Raids joined by a line on the left are on the same night. A finished raid moves to **Past** and stays there for 14 days.
+Raids joined by a line on the left are on the same night. A small loop beside the time means the raid repeats, so another one follows next week.
+
+A finished raid moves to **Past**. It's deleted 14 days after it started, along with its signups, reserves and drops.
 
 ## Answer a raid
 

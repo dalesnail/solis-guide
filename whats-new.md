@@ -5,13 +5,24 @@ description: "The changes in each version of Solis."
 
 The changes players notice in each version.
 
-## Next version
+## v0.5.0 (2026-12-26)
+Everyone in the guild needs this update.
+
+- New: raids that repeat every week. Turn on "Repeat every Sunday" (or whichever day you pick) when you make or edit a raid, and choose how many there are or leave it on "No end". The next raid shows up the morning after, ready for signups. Each week is its own raid, and last week's stays under Past.
+- Changing or deleting a repeating raid asks if you mean only this raid or later ones too. Cancel raid skips just that week.
+- Raids keep their start time when the clocks change.
 - New: raid leads and officers can reserve for other people. On Soft Res, click a name under Raiders, pick their items, then Done. It works for pugs, guildies without Solis and anyone else, also while reserves are locked.
 - Pugs show up by themselves. From an hour before a raid, everyone in your group who isn't in the guild is on the Lineup bench and the Soft Res list, with their class filled in. Right-click one on the Lineup to change their role.
 - Soft Res marks pugs, and shows leads which guildies don't have Solis.
 - Pugs can be given a hard reserve.
 - When the master looter picks the raid, everyone in the group without a spot in the lineup gets an empty one. Spots you already set stay as they are.
 - The master looter needs this version for reserves set by a lead to count in rolls.
+- Smoother: no more short stutter a few seconds after logging in, or at 7 PM Eastern, in guilds where many people use Solis.
+- Fixed: when the master looter disconnected or passed master loot on in the middle of a roll, the next master looter's rolls could stay on "Queued" and never start.
+- Fixed: pugs with accented letters in their name were saved with the wrong capitals, so they weren't recognized in the group.
+- Fixed: a pug who joined the guild couldn't sign up when their raid was continued with only the lineup invited.
+- Fixed: when many people joined one after another, Apply groups stopped sorting them into their groups partway through.
+- Fixed: starting the tour with the window minimized, or with a raid open beside it, gave an error.
 
 ## v0.4.0 (2026-12-24)
 - New: continue a raid on another night. Once a boss is dead, raid leads get a Continue button on Signups: pick a date and invite the lineup or everyone. Reserves, drops and the lineup stay, and so do +1s unless you turn them off. Everyone signs up again for the new night.

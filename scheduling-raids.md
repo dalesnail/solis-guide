@@ -16,13 +16,32 @@ On the **Raids** tab, click **New raid**.
 3. **Choose who's invited.** Guild invites everyone, or only level 60s. Teams invites one or more raid teams.
 4. **Pick a Raid Lead** for a guild raid. A Co-Lead is optional. Both can run and edit this raid.
 5. **Set the loot rules.** [What each one does](soft-reserves-and-loot.md#for-raid-leads)
-6. **Click Send invites.**
+6. **Repeat it every week,** if you like. [How repeating works](#repeat-a-raid-every-week)
+7. **Click Send invites.**
 
 To change something later, open the raid's **Edit** tab.
 
 ## Several raids in one night
 
 Open the first raid and click **+ Raid** at the top. The new raid copies the date, invites and loot rules, and each raid keeps its own signups, lineup and reserves. People can answer the whole night with one click.
+
+## Repeat a raid every week
+
+Turn on **Repeat every Sunday** (it shows the day you picked) in the New raid form, or later in the raid's **Edit** tab. **How many** counts the first raid too, so 8 means eight weeks in all. Leave it on **No end** to keep going.
+
+The next raid shows up at 6 AM server time on the morning after, with the same settings, leads and invites. Signups, reserves, +1s and the lineup start fresh. Nobody has to be online for it.
+
+Each week is its own raid. Last week's moves to **Past** with its drops, and is deleted after 14 days.
+
+| To do this | Do this |
+|---|---|
+| Change one week, or all from now on | Change the raid on its Edit tab and click **Save**. Solis asks **Only this raid** or **This and later raids** |
+| Skip a week | Click **Cancel raid** on that week's raid |
+| Stop after this raid | Turn the repeat switch off and save |
+| Delete it | Click **Delete raid** and pick this raid only, or later ones too |
+
+You can only change the repeat on the newest raid. Older weeks don't show the switch.
+{: .note .note}
 
 ## Answer for someone else
 

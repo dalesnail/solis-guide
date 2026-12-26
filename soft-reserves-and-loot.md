@@ -99,7 +99,7 @@ Raid leads and officers can set reserves for anyone: pugs, guildmates without So
 
 This also works while reserves are locked. The last change counts, so players with Solis can still change their own until you lock.
 
-The master looter needs the newest version of Solis, or reserves you set for others don't count in rolls.
+The master looter needs Solis v0.5.0 or newer, or reserves you set for others don't count in rolls.
 {: .note .important}
 
 ## For the master looter
@@ -143,7 +143,7 @@ Check the Soft Res tab. The usual reasons are that the item was hard reserved fo
 <details markdown="1">
 <summary><b>Where can I see who got what?</b></summary>
 
-Open the raid and look at its **Drops** tab. It appears after the first item is won, and lists each winner boss by boss. Items handed out through the game's own menu aren't listed.
+Open the raid and look at its **Drops** tab. It appears after the first item is won, and lists each winner boss by boss. Items handed out through the game's own menu aren't listed. Drops are kept for 14 days after the raid.
 
 </details>
 
