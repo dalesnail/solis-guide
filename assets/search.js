@@ -3,7 +3,7 @@
 (() => {
   // Words players type, and what the guide calls them. Add your own: "typed": ["what the guide says"].
   const SAME = {
-    sr: ["soft reserve"], softres: ["soft reserve"], hr: ["hard reserve"], hardres: ["hard reserve"], res: ["reserve"],
+    sr: ["soft reserve"], softres: ["soft reserve"], hr: ["hard reserve"], fr: ["free roll"], freeroll: ["free roll"], purple: ["nebula"], stars: ["nebula"], hardres: ["hard reserve"], res: ["reserve"],
     ml: ["master looter"], gm: ["guild master"], ms: ["main spec"], os: ["off spec"], de: ["disenchant"], dis: ["disenchant"],
     ony: ["onyxia"], bd: ["barrow deeps"], hs: ["hyjal summit"], bis: ["reserve"], motd: ["message day"],
     recurring: ["repeat"], recur: ["repeat"], weekly: ["repeat", "every week"], reschedule: ["continue", "edit"], extend: ["continue"], lockout: ["continue"],

@@ -23,6 +23,8 @@ Open a raid and go to **Lineup**. Everyone invited can look. Raid leads and offi
 
 **Pugs show up by themselves.** From an hour before the raid, everyone in your group who isn't in the guild appears on the bench and on Soft Res, with their class filled in. Right-click one to change their role. If someone isn't in your group yet, use **Add pug**.
 
+**To take a pug off,** right-click them and pick **Remove pug**. Their reserves go too, so others can reserve those items again.
+
 **Empty spots fill themselves.** When the master looter picks the raid, everyone in the group without a spot gets an empty one. Spots you set stay as they are.
 
 You can also [set a pug's soft reserves for them](soft-reserves-and-loot.md#reserve-for-someone-else).

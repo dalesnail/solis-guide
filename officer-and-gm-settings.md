@@ -30,7 +30,7 @@ Both start on.
 | Schedule a raid for the whole guild | No | No | Yes |
 | Edit or cancel a raid, and build its lineup | No | Their raids | Yes |
 | Set someone's answer | No | Their raids | Yes |
-| Hard reserve items, lock reserves | No | Their raids | Yes |
+| Hard reserve items, make free rolls, lock reserves | No | Their raids | Yes |
 | Set soft reserves for someone else | No | Their raids | Yes |
 | Change a team's members | No | Their team | Yes |
 | Create teams and pick their leads | No | No | Yes |

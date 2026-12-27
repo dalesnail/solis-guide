@@ -21,9 +21,21 @@ On the **Raids** tab, click **New raid**.
 
 To change something later, open the raid's **Edit** tab.
 
+### Set hard reserves before the invites
+
+With **Soft reserve** on, the form has a second tab, **Soft Res**. Use it to hard reserve items or make them free rolls before anyone can sign up.
+
+![The Soft Res tab in the New raid form](images/new-raid-soft-res.png){: width="560"}
+
+1. **Right-click an item** and pick a player, or **Free roll**.
+2. **Check your picks** on the right. Click the x to take one off.
+3. **Click Send invites.**
+
+On a raid that repeats, this only covers the first week.
+
 ## Several raids in one night
 
-Open the first raid and click **+ Raid** at the top. The new raid copies the date, invites and loot rules, and each raid keeps its own signups, lineup and reserves. People can answer the whole night with one click.
+Open the first raid and click **+ Raid** at the top. The new raid copies the date, invites and loot rules, and each raid keeps its own signups, lineup and reserves. People can turn on **Same answer for every raid this night** to answer them all with one click.
 
 ## Repeat a raid every week
 

@@ -14,6 +14,9 @@ Pick one in **Settings > Look**. It changes at once, with no reload.
 **Space,** the default
 [![The Space skin](images/skin-space.png)](images/skin-space.png)
 
+**Nebula,** purple with a faint band of stars
+[![The Nebula skin](images/skin-nebula.png)](images/skin-nebula.png)
+
 **Classic,** like the game's own windows
 [![The Classic skin](images/skin-classic.png)](images/skin-classic.png)
 
@@ -38,7 +41,7 @@ Small cards that pop up on screen. They're off until you choose what to see in *
 
 | Show | What you get |
 |---|---|
-| **Everything** | New raids, a reminder if you haven't answered the day before, raids moved or cancelled, reserves locked, a new guild message of the day, and a reminder 30 minutes before the start |
+| **Everything** | New raids, a reminder if you haven't answered the day before, raids moved or cancelled, reserves locked, an item you reserved being taken, a new guild message of the day, and a reminder 30 minutes before the start |
 | **Signups only** | New raids and the reminder to answer |
 | **Off** | Nothing |
 

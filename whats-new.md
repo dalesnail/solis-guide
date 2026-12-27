@@ -3,6 +3,28 @@ title: "What's new"
 description: "The changes in each version of Solis."
 ---
 
+## v0.5.2 (2026-12-27)
+- New: set hard reserves before the invites go out. With soft reserve on, New raid has a Soft Res tab: right-click an item, pick who gets it, then Send invites. [Set hard reserves before the invites](scheduling-raids.md#set-hard-reserves-before-the-invites)
+- New: free roll. Right-click an item on Soft Res and pick "Free roll": nobody can soft reserve it, and everyone can roll on it when it drops. It shows as FR. [Free rolls](soft-reserves-and-loot.md#for-raid-leads)
+- New: a notification when an item you soft reserved is hard reserved for someone else or made a free roll, so you can pick another one. It shows when notifications are set to Everything. [Notifications](settings-skins-and-notifications.md#notifications)
+- Onyxia: the Onyxia Hide Backpack is on the Soft Res list, so it can be reserved like the rest of the loot. [Reserve an item](soft-reserves-and-loot.md#reserve-an-item)
+- A reserved item always opens the master looter's loot window, even when it's below the raid's "Loot quality" (a green bag or recipe in a raid set to Epic). [For raid leads](soft-reserves-and-loot.md#for-raid-leads)
+- New skin: Nebula. Violet-black with magenta and violet highlights, and a faint band of stars that carries on from the main window into the raid window. Pick it in Settings > Look. [See the skins](settings-skins-and-notifications.md#skins)
+- Horde skin: Solis icons outside Members (minimap button, notifications, info marks) are bone instead of red, so they no longer look like "Solis update required".
+- Members: the orange of an out of date Solis is lighter, so it's easier to tell from the red of a required update.
+- Removing a pug from the lineup also clears their hard reserve, so others can reserve that item again. [Pugs in the lineup](lineups-and-teams.md#pugs)
+- Rounded corners are sharper everywhere: windows, boxes, buttons and bars are drawn for your screen's exact pixels. The Classic skin keeps the game's own art.
+- The on/off switches are sharper too, with the handle evenly placed.
+- Crafting: the profession bars have the same corners as the bars on the other pages.
+- Crafting: the scroll bar shows its handle right away, not only after you scroll.
+- About Me: the "Main" tag has the same text size as the buttons beside it.
+- Editing a raid continued on another night: "Loot quality" no longer runs into the note.
+- Classic skin: times on the Guild page ("10:30 PM") and AM, PM and the Raid Lead's name on a raid's Edit page are no longer cut off.
+- The small icons in Members, About Me, Settings and the raid lineup are sharper: each sits on your screen's exact pixels.
+- The outline around a popup while you place it follows the popup's own corners.
+- The Solis logo sits the same distance from the left and the top of the window.
+- Raids: "Same answer for every raid this night" is now off unless you turn it on, so your answer only counts for the raid you're looking at. [Answer a raid](raids-and-signups.md#answer-a-raid)
+
 ## v0.5.1 (2026-12-26)
 - New: a banner with the full message when the guild message of the day changes, or after you log in if it changed while you were away. It shows when notifications are set to Everything. [Notifications](settings-skins-and-notifications.md#notifications)
 - Horde skin: the mark for the character you're on, in About Me, is bone instead of red, so it no longer looks like the "Solis update required" mark.

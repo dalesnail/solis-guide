@@ -20,7 +20,7 @@ A finished raid moves to **Past**. It's deleted 14 days after it started, along 
 1. **The night's raids.** If the night has more than one, click to switch between them.
 2. **The time,** in server time, with your own time beside it.
 3. **Your answer.** Click one. You can change it whenever you like.
-4. **Same answer for every raid this night** answers them all at once. Turn it off to answer each one separately.
+4. **Same answer for every raid this night** is off, so your answer only counts for the raid you're looking at. Turn it on before you answer to give every raid that night the same answer.
 5. **Who's coming,** sorted by role. The list also shows the day each person answered.
 
 | Answer | Use it when |

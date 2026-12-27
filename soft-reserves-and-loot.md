@@ -12,12 +12,15 @@ Open the raid, then its **Soft Res** tab. The tab only appears when the raid use
 ![The Soft Res tab, with its parts numbered](images/soft-res.png)
 
 1. **Search the loot** by name, slot or type. Try `ring`, `2h` or `plate chest`.
-2. **Click an item** to reserve it. Items are listed boss by boss.
+2. **Click an item** to reserve it. Items are listed boss by boss. Onyxia's bag, the Onyxia Hide Backpack, is there too.
 3. **Click it again** to reserve it twice. That uses two of your reserves and gives you two rolls, and the better one counts. A third click lets it go.
 4. **HR** beside an item means it is hard reserved for one player, so nobody else can reserve it.
-5. **Yours** shows how many reserves you've used. Click the x to let one go.
-6. **Raiders** shows everyone's count. Point at a name to see their items.
-7. **Lock** is for raid leads. Once reserves are locked, players can't change theirs.
+5. **FR** means free roll. Nobody can reserve it, and everyone can roll on it when it drops.
+6. **Yours** shows how many reserves you've used. Click the x to let one go.
+7. **Raiders** shows everyone's count. Point at a name to see their items.
+8. **Lock** is for raid leads. Once reserves are locked, players can't change theirs.
+
+If an item you reserved becomes a hard reserve or a free roll, you get that reserve back. Pick something else, or ask a raid lead if reserves are locked. Solis tells you when [notifications](settings-skins-and-notifications.md#notifications) are set to Everything.
 
 Reserve before the boss dies. A reserve made after the kill doesn't count for that boss's loot.
 {: .note .important}
@@ -79,9 +82,13 @@ Loot rules belong to the raid. Set them when you make it, or later in its **Edit
 | **Recipes** | Lets people reserve recipes too | Off |
 | **+1** | Turn off to ignore +1s for this raid | On |
 | **Roll time** | How long each roll runs, 10 to 120 seconds | 30 s |
-| **Loot quality** | The lowest quality the loot window opens for | Epic |
+| **Loot quality** | The lowest quality the loot window opens for. Reserved items and free rolls always open it | Epic |
 
 **To hard reserve an item,** right-click it on the Soft Res tab and pick a raider or a pug. Officers and that raid's leads can do this. If the player isn't in the group when it drops, it becomes a normal roll.
+
+**To make an item a free roll,** right-click it and pick **Free roll**. Nobody can soft reserve it, and everyone can roll on it. **Open to soft reserve** undoes a free roll or a hard reserve.
+
+You can set both [before the invites go out](scheduling-raids.md#set-hard-reserves-before-the-invites).
 
 **To lock reserves,** press **Lock** under Raiders. Reserves never lock by themselves. If you're in the raid group around raid time, Solis also announces the lock to the raid.
 
