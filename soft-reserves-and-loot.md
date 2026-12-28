@@ -3,7 +3,7 @@ title: "Soft reserves and loot"
 description: "Reserve items, roll, understand who wins, and run loot as master looter."
 ---
 
-Reserve the items you want before the raid. When one drops, only the people who reserved it roll for it. Everything else is an open roll. Two boxes on this page let you practice in a real Solis window.
+Reserve the items you want before the raid. When one drops, only the people who reserved it roll for it. Everything else is an open roll. Three boxes on this page let you practice in a real Solis window.
 
 ## Reserve an item
 
@@ -117,7 +117,7 @@ The master looter needs Solis v0.5.0 or newer, or reserves you set for others do
 
 ## For the master looter
 
-Set the group to master loot. When a boss drops something good enough, the loot window opens by itself.
+Set the group to master loot. When a boss drops something good enough, the loot window opens by itself. To practice first, use [the made-up raid below](#practice-handing-out-loot).
 
 ![Solis asks which raid this is](images/which-raid.png)
 
@@ -136,6 +136,11 @@ Click an item that's been rolled to see every roll on it. The pin beside the X k
 |---|---|
 | `/solis loot` | Shows or hides the loot window |
 | `/solis roll [item]` | Starts a roll for an item you link |
+
+### Practice handing out loot
+
+**Try it yourself.** You're the master looter for a made-up raid of nine, and a boss just died. Award one item, roll the other two and give them out. The others roll by themselves.
+{: data-demo="loot"}
 
 ## Common questions
 

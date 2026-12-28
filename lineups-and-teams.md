@@ -17,6 +17,9 @@ Open a raid and go to **Lineup**. Everyone invited can look. Raid leads and offi
 6. **The flex mark** means the player offered another role. Point at them to see which.
 7. **Invite lineup** and **Apply groups** do the rest in the game.
 
+**Try it yourself.** This opens a real Solis window right here, with a made-up guild in it. You're Rowan, an officer. Drag people between the bench and the groups, then add a pug. Nothing you do is saved or sent anywhere.
+{: data-demo="lineup"}
+
 ### Pugs
 
 ![The Lineup tab with four pugs on the bench](images/pugs-lineup.png)

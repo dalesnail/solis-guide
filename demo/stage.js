@@ -162,7 +162,8 @@
         if (this.call("wheel", "boolean", ...at(e), -lines)) { e.preventDefault(); this.moved = true; }
       }, { passive: false });
 
-      // ------------------------------------------------ touch: tap, hold for a right-click, drag to scroll
+      // ------------------------------------------------ touch: tap, hold for a right-click, drag to scroll,
+      // sideways to pick up what can be dragged (up and down stays scrolling)
       let t = null, hold, away;
       const end = () => { clearTimeout(hold); t = null; };
       on(c, "touchstart", e => {
@@ -182,8 +183,19 @@
       on(c, "touchmove", e => {
         if (!t) return;
         const p = e.touches[0];
-        if (!t.scroll && !t.done && Math.hypot(p.clientX - t.x, p.clientY - t.y) < 8) return;
+        if (t.drag) { e.preventDefault(); this.call("move", null, ...at(p)); t.at = at(p); this.moved = true; return; }
+        const [dx, dy] = [p.clientX - t.x, p.clientY - t.y];
+        if (!t.scroll && !t.done && Math.hypot(dx, dy) < 8) return;
         clearTimeout(hold);
+        if (!t.scroll && !t.done && Math.abs(dx) > Math.abs(dy) && this.call("drags", "boolean", ...t.at)) {
+          e.preventDefault();
+          t.drag = true;
+          this.call("down", null, ...t.at, false);
+          this.call("move", null, ...at(p));
+          t.at = at(p);
+          this.moved = true;
+          return;
+        }
         if (t.done) { e.preventDefault(); return; }
         // 40 units a notch: the list follows the finger. At its end the page scrolls instead.
         const units = (p.clientY - t.last) * c.width / c.clientWidth / this.perUnit;
@@ -195,8 +207,14 @@
       on(c, "touchend", e => {
         if (!t) return;
         e.preventDefault(); // no mouse events after it
-        const { at, scroll, done } = t;
+        const { at, scroll, done, drag } = t;
         end();
+        if (drag) {
+          this.call("up", null, ...at);
+          this.call("leave", null);
+          this.after();
+          return;
+        }
         if (done) return;
         if (!scroll) {
           this.call("down", null, ...at, false);
@@ -207,7 +225,7 @@
         // The tooltip of what was tapped stays a moment.
         away = setTimeout(() => { this.call("leave", null); this.moved = true; }, scroll ? 0 : 1800);
       }, { passive: false });
-      on(c, "touchcancel", end);
+      on(c, "touchcancel", () => { if (t?.drag) this.call("up", null, -1, -1); end(); });
 
       // ------------------------------------------------ typing, through a real field so phones show a keyboard
       const f = this.field;
@@ -220,9 +238,12 @@
       on(f, "blur", () => { if (this.typing() !== null) { this.call("key", null, ""); this.after(); } });
 
       // ------------------------------------------------ time, only while in sight
+      let changed = false, told = 0;
       const tick = () => {
         if (!this.seen) return;
-        if (this.moved) { this.moved = false; this.after(); } else this.draw();
+        // What changes by itself, such as a timer, is told about twice a second.
+        if (this.moved) { this.moved = false; this.after(); } else changed = this.draw() || changed;
+        if (changed && performance.now() - told > 500) { changed = false; told = performance.now(); this.after(); }
         requestAnimationFrame(tick);
       };
       new IntersectionObserver(([e]) => {

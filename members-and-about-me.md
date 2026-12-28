@@ -28,3 +28,6 @@ You can fill this in for all your characters in the guild from any one of them.
 
 If you're happy to tank or heal when needed, tick it under **Can also play**. Solis never guesses this, so raid leads only know if you say so.
 {: .note .tip}
+
+**Try it yourself.** This opens a real Solis window right here, with a made-up guild in it. You're Elyn, a druid who just joined. Fill in About Me, then find yourself in Members. Nothing you do is saved or sent anywhere.
+{: data-demo="aboutme"}

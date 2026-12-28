@@ -19,7 +19,7 @@ On the **Raids** tab, click **New raid**.
 6. **Repeat it every week,** if you like. [How repeating works](#repeat-a-raid-every-week)
 7. **Click Send invites.**
 
-To change something later, open the raid's **Edit** tab.
+To change something later, open the raid's **Edit** tab. To practice first, use [the made-up guild below](#practice-making-a-raid).
 
 ### Set hard reserves before the invites
 
@@ -32,6 +32,11 @@ With **Soft reserve** on, the form has a second tab, **Soft Res**. Use it to har
 3. **Click Send invites.**
 
 On a raid that repeats, this only covers the first week.
+
+### Practice making a raid
+
+**Try it yourself.** This opens a real Solis window right here, with a made-up guild in it. You're Rowan, an officer. Schedule a raid, set a reserve and send the invites. Nobody gets them, and nothing is saved.
+{: data-demo="newraid"}
 
 ## Several raids in one night
 

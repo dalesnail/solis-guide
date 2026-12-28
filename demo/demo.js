@@ -6,7 +6,9 @@
 // Made by tools/webdemo in the Solis repo: change it there.
 "use strict";
 (() => {
-  const me = document.currentScript, BASE = new URL(".", me.src).href, version = me.dataset.version, W = 428, H = 478;
+  const me = document.currentScript, BASE = new URL(".", me.src).href, version = me.dataset.version;
+  // How big each scene's window is, in the game's units, with 4 to spare on every side.
+  const SIZES = { aboutme: [328, 478], loot: [384, 500] }, SIDE = [428, 478];
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; };
   const button = (cls, text, press) => { const b = el("button", cls, text); b.type = "button"; b.onclick = press; return b; };
   const scripts = {};
@@ -19,7 +21,9 @@
   });
 
   for (const about of document.querySelectorAll("[data-demo]")) {
+    const scene = about.dataset.demo, [W, H] = SIZES[scene] || SIDE;
     const box = el("div", "demo"), start = button("start", "Open the window", open);
+    box.style.setProperty("--w", W * 1.3 + "px"); // past that it only looks blown up
     about.before(box);
     box.append(about, start);
 
@@ -28,7 +32,7 @@
       start.textContent = "Loading";
       const live = el("div", "live"), screen = el("div", "screen"), side = el("div", "side"), canvas = el("canvas");
       canvas.setAttribute("role", "img");
-      canvas.setAttribute("aria-label", "A Solis raid window you can click in");
+      canvas.setAttribute("aria-label", "A Solis window you can click in");
       screen.append(canvas);
       live.append(screen, side);
       try {
@@ -45,13 +49,16 @@
           finished.hidden = !list.children.length || [...list.children].some(li => !li.classList.contains("done"));
         };
         const stage = await EasyDraftStage.start(canvas, {
-          base: BASE, version, scene: "web/" + about.dataset.demo, width: W, height: H, unit: canvas.clientWidth / W, background: [8, 13, 24], onState,
+          base: BASE, version, scene: "web/" + scene, width: W, height: H, unit: canvas.clientWidth / W, background: [8, 13, 24], onState,
           onProgress: p => { if (p < 1) start.textContent = `Loading ${Math.round(p * 100)}%`; },
         });
         box.stage = stage;
         for (const step of stage.run("steps").split("\n")) list.append(el("li", "", step));
         side.append(list, finished);
-        if (matchMedia("(pointer: coarse)").matches && /right-click/i.test(list.textContent)) side.append(el("p", "", "On a phone, press and hold to right-click."));
+        if (matchMedia("(pointer: coarse)").matches) {
+          if (/right-click/i.test(list.textContent)) side.append(el("p", "", "On a phone, press and hold to right-click."));
+          if (/\bdrag\b/i.test(list.textContent)) side.append(el("p", "", "To drag, start sideways. Up and down scrolls."));
+        }
         const row = el("div", "row");
         row.append(
           button("", "Start over", () => { for (const li of list.children) li.classList.remove("done"); stage.restart(); }),

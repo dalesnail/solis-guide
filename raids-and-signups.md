@@ -33,6 +33,9 @@ A finished raid moves to **Past**. It's deleted 14 days after it started, along 
 
 Point at a name to see that player's spec, note and exact answer time.
 
+**Try it yourself.** This opens a real Solis window right here, with a made-up guild in it. You're Wulf, who hasn't answered yet. Nothing you do is saved or sent anywhere.
+{: data-demo="signup"}
+
 ## Going away for a while?
 
 You don't have to decline raids one by one. Open **Members**, click **Away**, pick the days and save. Raids on those days list you under **Away** instead of No answer.

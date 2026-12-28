@@ -30,6 +30,10 @@ New here? Type `/solis` to open the window, then fill in the **About Me** tab. Y
 | Run loot as master looter | [Soft reserves and loot](soft-reserves-and-loot.md#for-the-master-looter) |
 | Check who is allowed to do what | [Officer and GM settings](officer-and-gm-settings.md) |
 
+## Practice first
+
+Some pages have a **Try it yourself** box: a real Solis window to click in, with a made-up guild. You can [answer a raid](raids-and-signups.md#answer-a-raid), [reserve an item](soft-reserves-and-loot.md#reserve-an-item), [fill in About Me](members-and-about-me.md#about-me), [make a raid](scheduling-raids.md#practice-making-a-raid), [build a lineup](lineups-and-teams.md#build-a-lineup), [set reserves as a raid lead](soft-reserves-and-loot.md#practice-as-a-raid-lead) or [hand out loot](soft-reserves-and-loot.md#practice-handing-out-loot).
+
 ## Three ways to open Solis
 
 - Type `/solis`
