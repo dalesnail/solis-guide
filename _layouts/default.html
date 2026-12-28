@@ -50,7 +50,8 @@
 <ul id="results" role="listbox" aria-label="Results"></ul>
 </dialog>
 <script src="{{ 'assets/search.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
-<script>
+{% if content contains 'data-demo=' %}<script src="{{ 'demo/demo.js' | relative_url }}?v={{ site.data.demo.version }}" data-version="{{ site.data.demo.version }}" defer></script>
+{% endif %}<script>
 // On a phone the menu starts folded.
 if (matchMedia("(max-width: 820px)").matches) document.getElementById("menu").open = false;
 else {

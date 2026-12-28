@@ -3,7 +3,7 @@ title: "Soft reserves and loot"
 description: "Reserve items, roll, understand who wins, and run loot as master looter."
 ---
 
-Reserve the items you want before the raid. When one drops, only the people who reserved it roll for it. Everything else is an open roll.
+Reserve the items you want before the raid. When one drops, only the people who reserved it roll for it. Everything else is an open roll. Two boxes on this page let you practice in a real Solis window.
 
 ## Reserve an item
 
@@ -24,6 +24,9 @@ If an item you reserved becomes a hard reserve or a free roll, you get that rese
 
 Reserve before the boss dies. A reserve made after the kill doesn't count for that boss's loot.
 {: .note .important}
+
+**Try it yourself.** This opens a real Solis window right here, with a made-up guild in it. You're Gorrim, a warrior with two reserves. Nothing you do is saved or sent anywhere.
+{: data-demo="raider"}
 
 ## When loot drops
 
@@ -88,7 +91,7 @@ Loot rules belong to the raid. Set them when you make it, or later in its **Edit
 
 **To make an item a free roll,** right-click it and pick **Free roll**. Nobody can soft reserve it, and everyone can roll on it. **Open to soft reserve** undoes a free roll or a hard reserve.
 
-You can set both [before the invites go out](scheduling-raids.md#set-hard-reserves-before-the-invites).
+You can set both [before the invites go out](scheduling-raids.md#set-hard-reserves-before-the-invites). To practice first, use [the made-up raid below](#practice-as-a-raid-lead).
 
 **To lock reserves,** press **Lock** under Raiders. Reserves never lock by themselves. If you're in the raid group around raid time, Solis also announces the lock to the raid.
 
@@ -106,6 +109,11 @@ This also works while reserves are locked. The last change counts, so players wi
 
 The master looter needs Solis v0.5.0 or newer, or reserves you set for others don't count in rolls.
 {: .note .important}
+
+### Practice as a raid lead
+
+**Try it yourself.** Now you're Rowan, an officer. Hard reserve an item, make a free roll, reserve for someone else and lock the reserves, all in a made-up raid.
+{: data-demo="lead"}
 
 ## For the master looter
 

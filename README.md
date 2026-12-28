@@ -21,6 +21,7 @@ Keep the block between the two `---` lines at the top. It holds the page's title
 | A command | `` `/solis` `` |
 | A picture | `![What it shows](images/lineup.png)` |
 | A highlighted box | The text, then `{: .note .tip}` on the next line. Also `.important` and `.warning` |
+| A Solis window to try | The text, then `{: data-demo="raider"}` on the next line, or `"lead"` for an officer's window |
 
 The "On this page" box makes itself from the headings, once a page has three or more. To leave it off a page, add `toc: false` under the description at the top.
 
@@ -42,6 +43,7 @@ Put the new picture in `images` with the same name as the old one. To use a new 
 
 - In `whats-new.md`, change the "Next version" heading to the version number and date, or add a new heading with the changes. End each line with a link to the part of the guide that explains it.
 - Update `solis_version` in `_config.yml`. It shows at the bottom of every page.
+- The windows to try (the `demo` folder) are built from Solis itself, with `tools/webdemo` in the Solis repo. Rebuild them so they match the release. Don't edit that folder by hand.
 
 ## Bug reports
 
