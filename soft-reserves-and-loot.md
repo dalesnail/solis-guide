@@ -20,7 +20,7 @@ Open the raid, then its **Soft Res** tab. The tab only appears when the raid use
 7. **Raiders** shows everyone's count. Point at a name to see their items.
 8. **Lock** is for raid leads. Once reserves are locked, players can't change theirs.
 
-If an item you reserved becomes a hard reserve or a free roll, you get that reserve back. Pick something else, or ask a raid lead if reserves are locked. Solis tells you when [notifications](settings-skins-and-notifications.md#notifications) are set to Everything.
+If an item you reserved becomes a hard reserve or a free roll, you get that reserve back. Pick something else, or ask a raid lead if reserves are locked. Solis tells you when [notifications](settings-skins-and-notifications.md#notifications) are set to Everything or Raids only.
 
 Reserve before the boss dies. A reserve made after the kill doesn't count for that boss's loot.
 {: .note .important}
@@ -85,7 +85,8 @@ Loot rules belong to the raid. Set them when you make it, or later in its **Edit
 | **Recipes** | Lets people reserve recipes too | Off |
 | **+1** | Turn off to ignore +1s for this raid | On |
 | **Roll time** | How long each roll runs, 10 to 120 seconds | 30 s |
-| **Loot quality** | The lowest quality the loot window opens for. Reserved items and free rolls always open it | Epic |
+| **Loot quality** | The lowest quality the loot window opens for. Reserved items, free rolls and Onyxia's bag always open it | Epic |
+| **Roll duplicates once** | One roll for all copies of the same item. [How it works](#when-the-same-item-drops-twice) | Off |
 
 **To hard reserve an item,** right-click it on the Soft Res tab and pick a raider or a pug. Officers and that raid's leads can do this. If the player isn't in the group when it drops, it becomes a normal roll.
 
@@ -94,6 +95,18 @@ Loot rules belong to the raid. Set them when you make it, or later in its **Edit
 You can set both [before the invites go out](scheduling-raids.md#set-hard-reserves-before-the-invites). To practice first, use [the made-up raid below](#practice-as-a-raid-lead).
 
 **To lock reserves,** press **Lock** under Raiders. Reserves never lock by themselves. If you're in the raid group around raid time, Solis also announces the lock to the raid.
+
+### When the same item drops twice
+
+Normally every copy gets its own roll. With **Roll duplicates once** on, everyone rolls once and the highest rolls win: two copies go to the top two, three to the top three.
+
+- Nobody wins two copies, even if they reserved the item twice.
+- A tie is only rerolled when it's for the last copy.
+- If there are more copies than people who reserved it, the rest are open to everyone who hasn't won one.
+- +1s work [as usual](#who-wins).
+
+The master looter needs Solis v0.5.3 or newer for this, and so does the raid lead who turns it on.
+{: .note .important}
 
 ### Reserve for someone else
 
@@ -130,7 +143,7 @@ Set the group to master loot. When a boss drops something good enough, the loot 
 5. **Rolls** come in best first. When it's over, the winner's row offers **Give**.
 6. **Assign** hands an item to anyone you choose, with or without a roll.
 
-Click an item that's been rolled to see every roll on it. The pin beside the X keeps the window open.
+Click an item that's been rolled to see every roll on it, with the winner highlighted and marked **Won**. The pin beside the X keeps the window open.
 
 | Command | What it does |
 |---|---|

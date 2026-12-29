@@ -44,7 +44,7 @@ Open the first raid and click **+ Raid** at the top. The new raid copies the dat
 
 ## Repeat a raid every week
 
-Turn on **Repeat every Sunday** (it shows the day you picked) in the New raid form, or later in the raid's **Edit** tab. **How many** counts the first raid too, so 8 means eight weeks in all. Leave it on **No end** to keep going.
+Turn on **Weekly**, under the time, in the New raid form or later in the raid's **Edit** tab. It repeats on the day you picked. Leave the number beside it on **No end** to keep going, or set how many weeks. The first raid counts too, so **8 weeks** means eight raids in all.
 
 The next raid shows up at 6 AM server time on the morning after, with the same settings, leads and invites. Signups, reserves, +1s and the lineup start fresh. Nobody has to be online for it.
 
@@ -54,7 +54,7 @@ Each week is its own raid. Last week's moves to **Past** with its drops, and is 
 |---|---|
 | Change one week, or all from now on | Change the raid on its Edit tab and click **Save**. Solis asks **Only this raid** or **This and later raids** |
 | Skip a week | Click **Cancel raid** on that week's raid |
-| Stop after this raid | Turn the repeat switch off and save |
+| Stop after this raid | Turn **Weekly** off and save |
 | Delete it | Click **Delete raid** and pick this raid only, or later ones too |
 
 You can only change the repeat on the newest raid. Older weeks don't show the switch.

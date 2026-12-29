@@ -1,6 +1,6 @@
 title: Solis guide
 description: A guide to Solis, the guild hub addon for WoW Forever.
-solis_version: v0.5.2
+solis_version: v0.5.3
 exclude: [README.md]
 defaults:
   - scope: { path: "" }

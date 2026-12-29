@@ -3,7 +3,7 @@ title: "Raids and signups"
 description: "Sign up for raids, answer a whole night at once and mark yourself away."
 ---
 
-The **Raids** tab lists every raid you're invited to, with your answer and how full it is. Click one to open it.
+The **Raids** tab lists every raid you or your other characters are invited to, with your answer and how full it is. Click one to open it.
 
 ## The raids list
 
@@ -35,6 +35,21 @@ Point at a name to see that player's spec, note and exact answer time.
 
 **Try it yourself.** This opens a real Solis window right here, with a made-up guild in it. You're Wulf, who hasn't answered yet. Nothing you do is saved or sent anywhere.
 {: data-demo="signup"}
+
+## Answer from another character
+
+You don't have to log in to your main to sign up. A raid one of your characters is invited to shows on all of them, with that character's name beside the answer.
+
+![Confirm asking which character is going](images/answer-alts.png){: width="560"}
+
+- **One of your characters is invited:** the buttons answer for them.
+- **Several are invited:** Confirm, Tentative, Late and Standby ask who's going. Decline answers right away.
+- **One spot per player:** picking another character moves your answer to them.
+
+A ring marks your own characters on Signups. A raid for the whole guild offers your main, the character you're on and your other level 60s. A team raid only offers characters on that team.
+
+Solis learns your characters when you log in, so log in once with each. Soft reserves are still made on the character who's going.
+{: .note .note}
 
 ## Going away for a while?
 

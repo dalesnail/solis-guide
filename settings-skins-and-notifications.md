@@ -41,11 +41,12 @@ Small cards that pop up on screen. They're off until you choose what to see in *
 
 | Show | What you get |
 |---|---|
-| **Everything** | New raids, a reminder if you haven't answered the day before, raids moved or cancelled, reserves locked, an item you reserved being taken, a new guild message of the day, and a reminder 30 minutes before the start |
+| **Everything** | All of Raids only, plus a new guild message of the day |
+| **Raids only** | Everything about raids you're invited to: new raids, a reminder if you haven't answered the day before, raids moved or cancelled, reserves locked, an item you reserved being taken, and a reminder 30 minutes before the start |
 | **Signups only** | New raids and the reminder to answer |
 | **Off** | Nothing |
 
-Both of the first two also tell you when a new Solis version is out. Raid leads hear about it when someone changes their answer in the last 6 hours before their raid.
+All of these but Off also tell you when a new Solis version is out. Raid leads hear about it when someone changes their answer in the last 6 hours before their raid.
 
 A new guild message of the day gets a bigger banner with the whole message. If it changed while you were away, the banner shows once after you log in. Click it to open the Guild tab.
 
