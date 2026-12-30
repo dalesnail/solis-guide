@@ -90,4 +90,4 @@ Continue came with v0.4.0. Older copies only see a raid that moved, so ask every
 
 ## Cancel or delete
 
-**Cancel raid** keeps it on the list, marked as cancelled, and you can restore it. **Delete raid** removes it for good, with its lineup and reserves. Both are on the Edit tab.
+**Cancel raid** keeps it on the list, marked as cancelled, and you can restore it. **Delete raid** removes it for good, with its lineup and reserves. Both are on the Edit tab. With a [split raid](lineups-and-teams.md#split-a-raid), cancel the first one instead of deleting it.

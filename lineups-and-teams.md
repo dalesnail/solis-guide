@@ -32,6 +32,32 @@ Open a raid and go to **Lineup**. Everyone invited can look. Raid leads and offi
 
 You can also [set a pug's soft reserves for them](soft-reserves-and-loot.md#reserve-for-someone-else).
 
+### Split a raid
+
+When more people are coming than the raid holds, its leads and officers see **Split raid** on Signups.
+
+![Signups with 20 people coming, room for 10, and the Split raid button outlined](images/split-raid.png){: width="560"}
+
+Click it twice to confirm. Solis makes a second raid at the same time, and nobody has to answer again.
+
+![The first raid's lineup, with the second raid's people listed on the left](images/split-lineup.png)
+
+**To move someone to the other raid,** open that raid's Lineup and drag them into a group. They leave the first one by themselves. The people already in the other raid are listed at the bottom of the bench.
+
+| Both raids share | Each raid has its own |
+|---|---|
+| Signups | Lineup |
+| Soft reserves, and the lock | Hard reserves and free rolls, copied when you split |
+| | Drops, boss kills and +1s |
+| | Everything on the Edit tab |
+
+**To undo the split,** delete the second raid. **To drop the first raid,** cancel it instead of deleting it. Deleting it loses the signups and reserves of anyone who isn't on v0.5.4 yet.
+
+You can split a raid until its first boss dies. The second raid can't repeat every week.
+
+Officers and leads should update to v0.5.4 before changing the lineups of a split raid, because an older version can put someone in both. The second raid's master looter needs v0.5.4 too, or the shared soft reserves don't count.
+{: .note .important}
+
 ### Invite and sort the raid
 
 - **Invite lineup** invites everyone you placed who is online, and turns the party into a raid when it needs to.

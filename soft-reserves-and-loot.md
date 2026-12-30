@@ -28,6 +28,8 @@ Reserve before the boss dies. A reserve made after the kill doesn't count for th
 **Try it yourself.** This opens a real Solis window right here, with a made-up guild in it. You're Gorrim, a warrior with two reserves. Nothing you do is saved or sent anywhere.
 {: data-demo="raider"}
 
+If the raid was [split in two](lineups-and-teams.md#split-a-raid), your reserves count in whichever raid you're in.
+
 ## When loot drops
 
 A popup appears when the master looter starts a roll you can join.

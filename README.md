@@ -41,7 +41,7 @@ Put the new picture in `images` with the same name as the old one. To use a new 
 
 ## After a Solis release
 
-- In `whats-new.md`, change the "Next version" heading to the version number and date, or add a new heading with the changes. End each line with a link to the part of the guide that explains it.
+- In `whats-new.md`, add the new version at the top: short lines grouped by area, each linked to the part of the guide that explains it. Take the oldest version off, so four stay.
 - Update `solis_version` in `_config.yml`. It shows at the bottom of every page.
 - The windows to try (the `demo` folder) are built from Solis itself, with `tools/webdemo` in the Solis repo. Rebuild them so they match the release. Don't edit that folder by hand.
 

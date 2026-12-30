@@ -7,7 +7,9 @@ Open the last tab, or right-click the minimap button.
 
 ## Skins
 
-Pick one in **Settings > Look**. It changes at once, with no reload.
+Pick one in **Settings > Look**. It changes at once, with no reload. Each card is drawn in its own skin, so you can see it before you pick it.
+
+![The skin cards on the Look page](images/skin-cards.png){: width="480"}
 
 <div class="gallery" markdown="1">
 
@@ -19,6 +21,9 @@ Pick one in **Settings > Look**. It changes at once, with no reload.
 
 **Classic,** like the game's own windows
 [![The Classic skin](images/skin-classic.png)](images/skin-classic.png)
+
+**Forever,** Classic's layout in WoW Forever's bronze and dark leather
+[![The Forever skin](images/skin-forever.png)](images/skin-forever.png)
 
 **Dark**
 [![The Dark skin](images/skin-dark.png)](images/skin-dark.png)

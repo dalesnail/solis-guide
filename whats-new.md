@@ -3,6 +3,20 @@ title: "What's new"
 description: "The changes in each version of Solis."
 ---
 
+## v0.5.4 {#v054}
+
+December 30, 2026. Restart the game after updating, or the Forever skin won't show up.
+{: .date}
+
+- **Raids**
+  - [Split raid](lineups-and-teams.md#split-a-raid): too many signups? Make two raids that share them, each with its own lineup
+- **Signups and lineup**
+  - [Last names on Signups](raids-and-signups.md#answer-a-raid), shortened to a letter when they don't fit
+  - [Wider raid and team windows](lineups-and-teams.md#build-a-lineup), with full names on the bench
+- **Look**
+  - [Forever](settings-skins-and-notifications.md#skins): a new skin in bronze and dark leather
+  - [New skin cards](settings-skins-and-notifications.md#skins): each one is drawn in its own skin
+
 ## v0.5.3 {#v053}
 
 December 28, 2026
@@ -55,38 +69,3 @@ December 26, 2026
   - [Lock popups](settings-skins-and-notifications.md#move-the-popups) so they can't be dragged by accident
 - **Look**
   - Horde skin: the mark for the character you're on is bone instead of red
-
-## v0.5.0 {#v050}
-
-December 26, 2026. Everyone in the guild needs this update.
-{: .date}
-
-- **Scheduling**
-  - [Repeating raids](scheduling-raids.md#repeat-a-raid-every-week): the same raid every week, with fresh signups
-  - [Change or skip one week](scheduling-raids.md#repeat-a-raid-every-week), or all later ones
-- **Loot**
-  - [Reserve for someone else](soft-reserves-and-loot.md#reserve-for-someone-else): for pugs and guildmates without Solis
-  - [Hard reserves for pugs](soft-reserves-and-loot.md#for-raid-leads)
-- **Lineup**
-  - [Pugs show up by themselves](lineups-and-teams.md#pugs), with their class filled in
-  - [Automatic spots](lineups-and-teams.md#pugs) for people in the group who don't have one
-- **Fixes**
-  - No more short stutter after logging in
-  - Rolls no longer get stuck when the master looter changes
-  - Raids keep their time when the clocks change
-  - Small fixes for pugs, Apply groups and the tour
-
-## v0.4.0 {#v040}
-
-December 24, 2026
-{: .date}
-
-- **Scheduling**
-  - [Continue on another night](scheduling-raids.md#continue-on-another-night): keep the reserves, drops and lineup
-  - [Boss kills](scheduling-raids.md#continue-on-another-night) show on the raid, and loot from dead bosses can't be reserved
-- **Notifications and popups**
-  - [Place every popup](settings-skins-and-notifications.md#move-the-popups) in one preview, with an optional grid
-- **Look**
-  - [Horde and Alliance skins](settings-skins-and-notifications.md#skins) have their own crests and colors
-- **Fixes**
-  - The loot window is faster, and Solis does less work in big guilds

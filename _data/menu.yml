@@ -2,6 +2,7 @@
 - heading: Start here
   pages:
     - { title: "Home", file: index }
+    - { title: "What's new", file: whats-new }
     - { title: "Getting started", file: getting-started }
 - heading: For everyone
   pages:
@@ -19,5 +20,4 @@
 - heading: Reference
   pages:
     - { title: "Commands and troubleshooting", file: commands-and-troubleshooting }
-    - { title: "What's new", file: whats-new }
     - { title: "Report a bug", file: report-a-bug }

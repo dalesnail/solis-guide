@@ -8,7 +8,7 @@
 (() => {
   const me = document.currentScript, BASE = new URL(".", me.src).href, version = me.dataset.version;
   // How big each scene's window is, in the game's units, with 4 to spare on every side.
-  const SIZES = { aboutme: [328, 478], loot: [384, 500] }, SIDE = [428, 478];
+  const SIZES = { aboutme: [328, 478], loot: [384, 500] }, SIDE = [488, 478];
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; };
   const button = (cls, text, press) => { const b = el("button", cls, text); b.type = "button"; b.onclick = press; return b; };
   const scripts = {};

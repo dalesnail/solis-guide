@@ -9,7 +9,7 @@ The **Raids** tab lists every raid you or your other characters are invited to, 
 
 ![The raids list](images/raids-list.png)
 
-Raids joined by a line on the left are on the same night. A small loop beside the time means the raid repeats, so another one follows next week.
+Raids joined by a line on the left are on the same night. A small loop beside the time means the raid repeats, so another one follows next week. If a raid was split in two, the list says which one you're in, like "In raid 2".
 
 A finished raid moves to **Past**. It's deleted 14 days after it started, along with its signups, reserves and drops.
 
@@ -31,7 +31,7 @@ A finished raid moves to **Past**. It's deleted 14 days after it started, along 
 | **Standby** | You can fill in if they need someone |
 | **Decline** | You can't come |
 
-Point at a name to see that player's spec, note and exact answer time.
+Point at a name to see that player's full name, spec, note and exact answer time.
 
 **Try it yourself.** This opens a real Solis window right here, with a made-up guild in it. You're Wulf, who hasn't answered yet. Nothing you do is saved or sent anywhere.
 {: data-demo="signup"}
@@ -58,6 +58,12 @@ You don't have to decline raids one by one. Open **Members**, click **Away**, pi
 ![The Away window](images/away.png)
 
 It covers all your characters. Click **Clear** if you're back early.
+
+## When a raid is split in two
+
+If more people sign up than a raid holds, its leads can [split it into two raids](lineups-and-teams.md#split-a-raid). Both share the same signups and soft reserves, so you don't have to answer again.
+
+Once you have a spot, Signups says "You're in" and the raid's name. Your notifications are only about that raid.
 
 ## The other tabs on a raid
 

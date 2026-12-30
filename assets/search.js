@@ -17,7 +17,7 @@
     remove: ["remove", "delete"], group: ["group", "lineup"], groups: ["group", "lineup"], roster: ["lineup", "members"], bench: ["bench"],
     keybind: ["key"], hotkey: ["key"], slash: ["commands"], command: ["commands"], timezone: ["time zone"], tz: ["time zone"],
     demo: ["practice", "try"], tutorial: ["practice", "try"], interactive: ["practice", "try"],
-    unlock: ["lock"], cancel: ["cancel"], move: ["move", "drag"], install: ["install"], outsider: ["pug"], nonguild: ["pug"], random: ["pug"], two: ["two", "several"], multiple: ["several"], 2: ["2", "two", "several"], history: ["drops", "history"],
+    unlock: ["lock"], cancel: ["cancel"], move: ["move", "drag"], install: ["install"], outsider: ["pug"], nonguild: ["pug"], random: ["pug"], split: ["split"], overfull: ["split"], full: ["full", "split"], bronze: ["forever"], surname: ["last names", "full name"], two: ["two", "several"], multiple: ["several"], 2: ["2", "two", "several"], history: ["drops", "history"],
   };
   const SKIP = new Set("a an and are as at be but by can do does for from get got have how i if in into is it its me my of on or our so that the their them they this to us was we what when where which who whom why will with would you your".split(" "));
 
