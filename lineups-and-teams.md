@@ -44,6 +44,11 @@ Click it twice to confirm. Solis makes a second raid at the same time, and nobod
 
 **To move someone to the other raid,** open that raid's Lineup and drag them into a group. They leave the first one by themselves. The people already in the other raid are listed at the bottom of the bench.
 
+**Both raids share one bench.** Anyone you take out of a group is back on the bench in both lineups, so you can move people around as often as you like. If you drop someone onto a taken spot from the bench or the other raid, whoever had it goes to the bench.
+
+**Try it yourself.** This opens a real Solis window right here, with a made-up guild in it. You're Rowan, an officer with 15 people for a raid of 10. Split the raid, then move people between the two. Nothing you do is saved or sent anywhere.
+{: data-demo="split"}
+
 | Both raids share | Each raid has its own |
 |---|---|
 | Signups | Lineup |

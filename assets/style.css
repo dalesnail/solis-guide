@@ -74,7 +74,7 @@ main .demo { position: relative; background: var(--note); border-radius: 14px; p
 .demo .start { background: var(--link); color: #08111f; }
 .demo .start:hover { background: #bcd7fa; }
 .demo [hidden] { display: none !important; }
-.demo .live { display: grid; gap: 20px; margin-top: 4px; }
+.demo .live { display: grid; align-items: start; gap: 20px; margin-top: 4px; }
 .demo .screen { position: relative; max-width: var(--w); border-radius: 14px; overflow: hidden; background: var(--bg); }
 .demo canvas { display: block; width: 100%; height: auto; touch-action: manipulation; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; outline: 0; }
 .demo .screen .start { position: absolute; inset: 0; margin: auto; width: fit-content; height: fit-content; }
