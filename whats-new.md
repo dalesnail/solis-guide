@@ -3,17 +3,17 @@ title: "What's new"
 description: "The changes in each version of Solis."
 ---
 
-## v0.5.5 {#v055}
+## v0.5.6 {#v056}
 
-December 31, 2026. Restart the game after updating, or the roll log won't work.
+<span id="v055"></span>December 31, 2026. Includes v0.5.5. This update is required. Restart the game after updating, or the roll log won't work.
 {: .date}
 
 - **Loot**
-  - [Roll log](soft-reserves-and-loot.md#see-everyones-rolls): click an item on a raid's Drops tab to see every roll, who passed, and why a roll didn't count. It starts with your next raid
+  - [Roll log](soft-reserves-and-loot.md#see-everyones-rolls): click an item on a raid's Drops tab to see every roll, who passed, who reserved it but didn't roll, and why a roll didn't count. It starts with your next raid
   - [Drops in kill order](soft-reserves-and-loot.md#see-everyones-rolls): the first boss you killed is at the top
   - [Roll popup](soft-reserves-and-loot.md#when-loot-drops): the X shows once you've rolled or passed, and closing the popup never passes for you
-  - [Raid warnings name everyone](soft-reserves-and-loot.md#q-can-people-without-solis-roll) who reserved the item, not just the first 6. The master looter needs v0.5.5
-  - [Changed your mind?](soft-reserves-and-loot.md#when-loot-drops) A typed /roll replaces your pass while the item is still open. The master looter needs v0.5.5
+  - [Raid warnings name everyone](soft-reserves-and-loot.md#q-can-people-without-solis-roll) who reserved the item, not just the first 6
+  - [Changed your mind?](soft-reserves-and-loot.md#when-loot-drops) A typed /roll replaces your pass while the item is still open
 - **Fixes**
   - Drops shows the winning roll again when nobody rolled at first and the item was rerolled
   - The Solis logo sits better in the Forever skin

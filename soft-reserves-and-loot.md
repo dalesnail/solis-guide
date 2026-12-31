@@ -85,9 +85,12 @@ Unsure about a roll? Open the raid's **Drops** tab, which lists every item and i
 ![The Drops tab with one item unfolded, its parts numbered](images/drops.png)
 
 1. The item, its winner and the winning roll. Click it to open or close the list.
-2. Every roll that counted, best first, with each player's +1s.
+2. Every roll that counted, best first, with each player's +1s. **SR** is a roll on a reserved item. Two numbers in brackets are the rolls of someone who reserved it twice.
 3. Rolls that didn't count, and why.
 4. Who passed.
+5. Who reserved the item but didn't roll or pass.
+
+If nobody won and the master looter assigned the item, you can open it too.
 
 | Reason | What happened |
 |---|---|
