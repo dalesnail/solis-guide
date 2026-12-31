@@ -41,9 +41,11 @@ A popup appears when the master looter starts a roll you can join.
 | **Main Spec** | You want it for the spec you raid as | `/roll 100` |
 | **Off Spec** | You'd use it, but main specs go first | `/roll 99` |
 | **Disenchant** | Enchanters only, on items nobody reserved | `/roll 98` |
-| **Pass** | You're out. Closing the popup does the same | |
+| **Pass** | You're out | |
 
-Your first roll counts, and a pass is final.
+Your first roll counts. The popup has no X until you roll or pass, and after that the X only closes it.
+
+**Passed by mistake?** Type the `/roll` from the table while the item is still open. It replaces your pass if the master looter has v0.5.5 or newer. An item closes when its time runs out, or as soon as everyone has rolled or passed.
 
 If you tie for the win, the popup comes back as **Tie Reroll** and shows who you tied with. Press **Reroll** before the bar runs out.
 
@@ -75,6 +77,28 @@ Here is one roll, best first:
 | Sunniva | Off Spec 78 | 0 | 4th |
 
 Cinder rolled higher than Torvin, but has two +1s. Sunniva had the highest number of all, but Off Spec comes after every Main Spec roll.
+
+### See everyone's rolls
+
+Unsure about a roll? Open the raid's **Drops** tab, which lists every item and its winner, boss by boss, first kill at the top. Click an item with an arrow to see who rolled what.
+
+![The Drops tab with one item unfolded, its parts numbered](images/drops.png)
+
+1. The item, its winner and the winning roll. Click it to open or close the list.
+2. Every roll that counted, best first, with each player's +1s.
+3. Rolls that didn't count, and why.
+4. Who passed.
+
+| Reason | What happened |
+|---|---|
+| **Too early** or **Too late** | They rolled before the roll started or after it ended |
+| **Rolled again** | Only the first roll counts |
+| **Not reserved** | The item was reserved, but not by them |
+| **Already won one** | They already won a copy of this item |
+| **Not in the tie** | Only the tied players could reroll |
+| **Wrong range** | They typed a roll Solis doesn't use, or picked Disenchant on a reserved item |
+
+You only see the rolls if you were in the raid with Solis running. Everyone else sees just the winners.
 
 ## For raid leads
 
@@ -162,7 +186,9 @@ Click an item that's been rolled to see every roll on it, with the winner highli
 <details markdown="1">
 <summary><b>Can people without Solis roll?</b></summary>
 
-Yes, on open rolls. Solis reads the game's own `/roll`, so they type `/roll 100` for Main Spec or `/roll 99` for Off Spec.
+Yes. Solis reads the game's own `/roll`, so they type `/roll 100` for Main Spec or `/roll 99` for Off Spec.
+
+For a reserved item, the raid warning names everyone in the raid who reserved it, so they know they can roll with `/roll 100`.
 
 </details>
 
@@ -176,7 +202,7 @@ Check the Soft Res tab. The usual reasons are that the item was hard reserved fo
 <details markdown="1">
 <summary><b>Where can I see who got what?</b></summary>
 
-Open the raid and look at its **Drops** tab. It appears after the first item is won, and lists each winner boss by boss. Items handed out through the game's own menu aren't listed. Drops are kept for 14 days after the raid.
+Open the raid and look at its **Drops** tab. It appears after the first item is won, and lists each winner boss by boss, in the order they were killed. Click an item there to [see everyone's rolls](#see-everyones-rolls). Items handed out through the game's own menu aren't listed. Drops are kept for 14 days after the raid.
 
 </details>
 

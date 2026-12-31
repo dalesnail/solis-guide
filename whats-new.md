@@ -3,6 +3,21 @@ title: "What's new"
 description: "The changes in each version of Solis."
 ---
 
+## v0.5.5 {#v055}
+
+December 31, 2026. Restart the game after updating, or the roll log won't work.
+{: .date}
+
+- **Loot**
+  - [Roll log](soft-reserves-and-loot.md#see-everyones-rolls): click an item on a raid's Drops tab to see every roll, who passed, and why a roll didn't count. It starts with your next raid
+  - [Drops in kill order](soft-reserves-and-loot.md#see-everyones-rolls): the first boss you killed is at the top
+  - [Roll popup](soft-reserves-and-loot.md#when-loot-drops): the X shows once you've rolled or passed, and closing the popup never passes for you
+  - [Raid warnings name everyone](soft-reserves-and-loot.md#q-can-people-without-solis-roll) who reserved the item, not just the first 6. The master looter needs v0.5.5
+  - [Changed your mind?](soft-reserves-and-loot.md#when-loot-drops) A typed /roll replaces your pass while the item is still open. The master looter needs v0.5.5
+- **Fixes**
+  - Drops shows the winning roll again when nobody rolled at first and the item was rerolled
+  - The Solis logo sits better in the Forever skin
+
 ## v0.5.4 {#v054}
 
 December 30, 2026. Restart the game after updating, or the Forever skin won't show up.
@@ -58,14 +73,3 @@ December 27, 2026
   - Clearer colors for out of date Solis, and on the Horde skin
 - **Fixes**
   - Cut off times on the Classic skin, and small layout fixes in Crafting, About Me and Edit
-
-## v0.5.1 {#v051}
-
-December 26, 2026
-{: .date}
-
-- **Notifications**
-  - [Message of the day banner](settings-skins-and-notifications.md#notifications) when the guild message changes
-  - [Lock popups](settings-skins-and-notifications.md#move-the-popups) so they can't be dragged by accident
-- **Look**
-  - Horde skin: the mark for the character you're on is bone instead of red

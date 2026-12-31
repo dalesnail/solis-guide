@@ -71,7 +71,7 @@ Once you have a spot, Signups says "You're in" and the raid's name. Your notific
 |---|---|
 | **Lineup** | The groups, and who is on the bench |
 | **Soft Res** | Reserving loot, on raids that use it. [How it works](soft-reserves-and-loot.md) |
-| **Drops** | Who won what. It appears after the first item is won |
+| **Drops** | Who won what, and [everyone's rolls](soft-reserves-and-loot.md#see-everyones-rolls). It appears after the first item is won |
 | **Edit** | Raid leads and officers only |
 
 ## Common questions

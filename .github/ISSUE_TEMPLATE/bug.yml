@@ -22,7 +22,7 @@ body:
     attributes:
       label: Solis version
       description: It's at the bottom of Settings > General.
-      placeholder: v0.5.4
+      placeholder: v0.5.5
     validations: { required: true }
   - type: dropdown
     id: where
